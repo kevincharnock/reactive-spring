@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: reactivejava
+
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5433/codechella
+    username: ${DB_USER}
+    password: ${DB_PASS}
+
+  flyway:
+    url: jdbc:postgresql://localhost:5433/codechella
+    user: ${DB_USER}
+    password: ${DB_PASS}
+
+
